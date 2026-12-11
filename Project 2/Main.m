@@ -1,5 +1,21 @@
-
+%--------------------------------------------------------------------------
+% One-Dimensional Pore Pressure Diffusion and Settlement
+%
+% Computes pore pressure evolution using an explicit finite-difference
+% method, calculates settlement over time, and plots settlement and pore
+% pressure profiles at requested times.
+%
+% Author:
+%   Evan M. Stearns
+%   University of Minnesota
+%
+% Version:
+%   11 December 2026
+%--------------------------------------------------------------------------
 % Defs
+clear;
+close all;
+
 h = 1;
 n = 20;
 delta_Z = h/n;
@@ -11,8 +27,6 @@ T_requested = [0.1, 0.2, 0.5, 1, 2, 10];
 
 time = 0;
 timeIndex = time + 1;
-
-
 
 % Pore Presure Matrix int (W)
 % W = 1 for 0 <= z <= 1 at time T = 0.
